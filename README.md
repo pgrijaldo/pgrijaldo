@@ -1,4 +1,5 @@
-## Hi there 👋
+## Hi there! 👋
+I'm Paula, a software developer passionate about creating things.
 
 <!--
 **pgrijaldo/pgrijaldo** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
